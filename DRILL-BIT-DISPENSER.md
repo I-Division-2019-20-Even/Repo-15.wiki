@@ -15,3 +15,4 @@ The functional length of a bit determines how deep a hole can be drilled, and al
 
 # Drill Bit Dispenser
 A drill bit dispenser is a device which can store the different types of drill bits which are used for creating holes and for other purposes.
+It is used to store the drills of the different sizes so that the required drill can be taken out easily.
