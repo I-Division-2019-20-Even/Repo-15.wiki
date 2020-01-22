@@ -1,4 +1,17 @@
-# Need statement : Drill bit dispenser
+# Need statement : Drill bit dispenser 
+## Questions And Answers         
+|Sl.No|Questions|Answers|Objective/Function/Constraint|
+|-----|---------|-------|-----------------------------|
+| 1 | Should the machine be automatic | The machine should be automatic | Objective |
+| 2 | Should the machine be fixed or portable | The machine can be fixed | Objective |
+| 3 | Should the machine be user friendly | Yes | Objective |
+| 4 | For what duration the machine should work | It must work for 6 hours in a single battery life | Constraint |
+| 5 | What should be the budget of the machine | Try to make it within Rs.6000 | Constraint |
+| 6 | What features do you expect |*  It must dispense the drill bits<br> * It must scan the student ID card <br>* It should store the information of user<br> * It must provide a notification after the completion of task|Functions|
+| 7 | Should it provide the required size drill bit | Yes | Objective |
+| 8 | How many drill bits of single size must present in the machine | Minimum 30 drill bits of each size | Constraint |
+| 9 |  What are the sizes of the drill bits that the machine must provide | 2mm, 3mm, 4mm, 5mm, 6mm|Constraint|
+| 10 | How much drill bits the machine must provide per minute | It must provide minimum of 2 drills per minute | Constraint |
 
 ## Identifying Client's objectives 
 
