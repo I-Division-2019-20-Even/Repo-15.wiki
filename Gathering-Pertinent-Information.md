@@ -7,10 +7,12 @@ A drill bit dispenser can be like pencil dispenser where instead of pencils dril
 ![image](https://cdn.instructables.com/FY9/S0UW/JL2KGFHM/FY9S0UWJL2KGFHM.LARGE.jpg?auto=webp&frame=1&fit=bounds)
 
 # Possible Solutions
-A drill bit dispenser can be prepared just as like a pencil dispenser is prepared but instead of using a pencil the drill bits can be used.A drill bit dispenser is prepared by using card boards and drills as shown in the below link.
+1)A drill bit dispenser can be prepared just as like a pencil dispenser is prepared but instead of using a pencil the drill bits can be used.A drill bit dispenser is prepared by using card boards and drills as shown in the below link.
 [https://www.youtube.com/watch?v=kgdg-hEJmRw](video)
 
 Here further the id card scanner must be used then the drills must dispense or should receive from the user.
+2)The scanning of id card can be done from any one of the following processes showed in video.
+[<p><a href="https://www.idwholesaler.com/learning-center/common-id-card-types/?wvideo=vxgdi1gpcn"><img src="https://embedwistia-a.akamaihd.net/deliveries/8ab6a5efb867a6f3f6093471ff8f3ca0.jpg?image_play_button_size=2x&amp;image_crop_resized=960x540&amp;image_play_button=1&amp;image_play_button_color=54bbffe0" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.idwholesaler.com/learning-center/common-id-card-types/?wvideo=vxgdi1gpcn">The 4 Most Common ID Card Types | ID Wholesaler</a></p>](url)
 
 | Sl.No |Components or parts used | Mechanism/working Principle identified|Links|
 |-------|-------------------------|---------------------------------------|-----|
