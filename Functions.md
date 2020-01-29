@@ -24,5 +24,6 @@
 |* Scanning ID CARD|Barcode scanner|Photocopy scanner|USN scanner|Finger print scanner|
 |* Notification|Buzzer|LCD screen display|LCD indicator|Vibrate/speaker|
 |* Dispensing|Pencil dispenser|Chalk dispenser|Chocolate dispenser|Toothbrush dispenser|
+|* Storing information|Using computers|Documents|
 
 * Rest all of the function depends upon the programming.
